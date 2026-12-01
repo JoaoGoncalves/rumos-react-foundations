@@ -45,7 +45,7 @@ export const ordenarPorAno = (livros) => {
 
 // 7. Optional chaining + nullish coalescing:
 //    devolve o nome da editora, ou 'Desconhecida' se o livro não tiver editora.
-//    (o livro com id 5 não tem editora — sem ?. isto rebenta com TypeError)
+//    (o livro com id 5 não tem editora — sem ?. isto faz throw de um TypeError)
 export const nomeEditora = (livro) => {
   // TODO
 };
