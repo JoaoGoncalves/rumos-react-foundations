@@ -24,7 +24,7 @@ export const atualizarLivro = (livro, alteracoes) => ({ ...livro, ...alteracoes 
 
 // 4. Devolve um NOVO livro com a tag acrescentada ao array `tags`.
 //    Nem o livro original nem o array original de tags podem mudar.
-//    (o spread é superficial: o array tags também tem de ser copiado)
+//    (o spread faz uma shallow copy: o array tags também tem de ser copiado)
 export const adicionarTag = (livro, tag) => ({
   ...livro,
   tags: [...livro.tags, tag],

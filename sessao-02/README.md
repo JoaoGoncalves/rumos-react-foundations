@@ -26,7 +26,7 @@ Continuamos na pasta `react-trabalho/sessao-01/js-moderno`. Os ficheiros que esc
 
 | Ficheiro | Tema |
 |---|---|
-| `juntos/04-imutabilidade.js` | valores e referências, `===`, cópia superficial, `const` não é imutável |
+| `juntos/04-imutabilidade.js` | valores e referências, `===`, shallow copy vs deep copy, `const` não é imutável |
 | `juntos/05-metodos-array.js` | `map`, `filter`, `reduce`, `find`, `some`/`every`, `toSorted`, `?.` e `??` |
 | `juntos/07-event-loop.js` | em que ordem aparecem as letras? |
 | `juntos/06-async.js` | Promises, `.then()`, `async`/`await`, `Promise.all`, `fetch` |
