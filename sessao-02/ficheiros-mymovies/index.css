@@ -1,17 +1,17 @@
 :root {
-  --texto: #1f2328;
-  --texto-suave: #59636e;
-  --fundo: #f6f7f9;
-  --cartao: #ffffff;
-  --borda: #d8dee4;
-  --destaque: #3242f1;
-  --alto: #1a7f37;
+  --text: #1f2328;
+  --text-muted: #59636e;
+  --background: #f6f7f9;
+  --card-bg: #ffffff;
+  --border: #d8dee4;
+  --accent: #3242f1;
+  --high: #1a7f37;
   --normal: #59636e;
 
   font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
   line-height: 1.5;
-  color: var(--texto);
-  background: var(--fundo);
+  color: var(--text);
+  background: var(--background);
 }
 
 * {
@@ -28,47 +28,47 @@ body {
   padding: 2rem 1.5rem;
 }
 
-.cabecalho h1 {
+.header h1 {
   margin: 0;
   font-size: 1.75rem;
 }
 
-.cabecalho p {
+.header p {
   margin: 0.25rem 0 0;
-  color: var(--texto-suave);
+  color: var(--text-muted);
 }
 
-.grelha {
+.grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 1rem;
   margin-top: 1.5rem;
 }
 
-.cartao {
-  background: var(--cartao);
-  border: 1px solid var(--borda);
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 1.25rem;
 }
 
-.cartao h2 {
+.card h2 {
   margin: 0 0 0.25rem;
   font-size: 1.15rem;
 }
 
-.cartao .subtitulo {
+.card .subtitle {
   margin: 0;
-  color: var(--texto-suave);
+  color: var(--text-muted);
 }
 
-.cartao .detalhes {
+.card .details {
   margin: 0.75rem 0 0;
   font-size: 0.9rem;
-  color: var(--texto-suave);
+  color: var(--text-muted);
 }
 
-.etiqueta {
+.badge {
   display: inline-block;
   margin-top: 0.75rem;
   padding: 0.15rem 0.6rem;
@@ -77,18 +77,18 @@ body {
   font-weight: 600;
 }
 
-.etiqueta.alto {
-  color: var(--alto);
+.badge.high {
+  color: var(--high);
   background: #dafbe1;
 }
 
-.etiqueta.normal {
+.badge.normal {
   color: var(--normal);
   background: #eef0f3;
 }
 
-.rodape {
+.footer {
   margin-top: 2rem;
   font-size: 0.85rem;
-  color: var(--texto-suave);
+  color: var(--text-muted);
 }
