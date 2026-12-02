@@ -26,10 +26,11 @@ Continuamos na pasta `react-trabalho/sessao-01/js-moderno`. Os ficheiros que esc
 
 | Ficheiro | Tema |
 |---|---|
-| `juntos/04-imutabilidade.js` | valores e referências, `===`, shallow copy vs deep copy, `const` não é imutável |
-| `juntos/05-metodos-array.js` | `map`, `filter`, `reduce`, `find`, `some`/`every`, `toSorted`, `?.` e `??` |
-| `juntos/07-event-loop.js` | em que ordem aparecem as letras? |
-| `juntos/06-async.js` | Promises, `.then()`, `async`/`await`, `Promise.all`, `fetch` |
+| `juntos/05-imutabilidade.js` | valores e referências, `===`, shallow copy vs deep copy, `const` não é imutável |
+| `juntos/06-metodos-arrays.js` | `map`, `filter`, `reduce`, `find`, `?.` e `??` |
+| `juntos/07-async.js` | Promises, `.then()`, `async`/`await`, `Promise.all`, `fetch` |
+
+O event loop ("em que ordem aparecem as letras?") está nos snippets e nos slides 16 a 20.
 
 Correr com `node juntos/<ficheiro>.js`.
 
@@ -60,6 +61,14 @@ O exercício da sessão está em [`primeiro-componente-exercicio.md`](primeiro-c
 
 ## Depois da sessão (`git pull`)
 
-No fim da sessão entram no repositório: o código que escrevemos juntos, as soluções dos exercícios 01 a 04, o projeto `mymovies` da aula, os snippets e os slides.
+Na sessão de 2 dez vimos a imutabilidade e corrigimos os exercícios 01 a 04, os métodos de array, o event loop e as Promises com `async`/`await`. No React, criámos o projeto `mymovies` com o Vite, vimos como arranca e escrevemos o primeiro componente, o `Header` (slide 31). Já estão no repositório:
 
-**Para a sessão 3 (6.ª, 4 dez):** os exercícios 05 e 06 (arrays e async) em `sessao-01/js-moderno`, e acabar o exercício 2.1/2.2.
+- `sessao-01/js-moderno/juntos/` — o código que escrevemos juntos (`05-imutabilidade.js`, `06-metodos-arrays.js`, `07-async.js`);
+- `sessao-01/js-moderno/solucoes/` — as soluções dos exercícios 01 a 04;
+- `sessao-02/mymovies/` — o projeto React da aula, até ao `Header` (`npm install` e `npm run dev`);
+- `snippets/sessao-02-snippets-parte1.md` (e `.txt`) — o código da sessão até ao `Header`;
+- `slides/Slides-Sessao-02-parte1.pdf` — os slides 1 a 31.
+
+**Para a sessão 3 (6.ª, 4 dez), sozinhos: os exercícios 05 e 06** (arrays e async), na vossa pasta `react-trabalho/sessao-01/js-moderno`. Entregam pelo Moodle até 6.ª: a resposta no tópico do fórum, ou o link de um repositório git para onde me convidem.
+
+**Na 6.ª** revemos o arranque do projeto React, fazemos juntos o `MovieCard` (o JSX com os dados dos filmes) e os exercícios 2.1 e 2.2 na aula. Depois, props e listas.
