@@ -65,7 +65,7 @@ Na sessão de 2 dez vimos a imutabilidade e corrigimos os exercícios 01 a 04, o
 
 - `sessao-01/js-moderno/juntos/` — o código que escrevemos juntos (`05-imutabilidade.js`, `06-metodos-arrays.js`, `07-async.js`);
 - `sessao-01/js-moderno/solucoes/` — as soluções dos exercícios 01 a 04;
-- `sessao-02/mymovies/` — o projeto React da aula, até ao `Header` (`npm install` e `npm run dev`);
+- `mymovies/` — o projeto React da aula, até ao `Header` (`npm install` e `npm run dev`). Desde a sessão 3 está na raiz do repositório, porque é o mesmo projeto até ao fim; a versão do fim desta sessão é a tag `sessao-02` (`git checkout sessao-02`, e `git checkout main` para voltar);
 - `snippets/sessao-02-snippets-parte1.md` (e `.txt`) — o código da sessão até ao `Header`;
 - `slides/Slides-Sessao-02-parte1.pdf` — os slides 1 a 31.
 

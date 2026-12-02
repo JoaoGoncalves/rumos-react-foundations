@@ -21,4 +21,4 @@ Dicas: destructuring para tirar os valores do objeto; um template literal para o
 3. Antes do `return`, montar o texto com um template literal: `React Foundations · Rumos · 9 sessões`.
 4. Devolver um `<footer className="footer">` com esse texto e usá-lo no fim do `App`.
 
-A solução chega ao repositório no fim da sessão (`git pull`), no projeto `sessao-02/mymovies/`. Não espreitem antes de tentar!
+A solução chega ao repositório no fim da sessão (`git pull`), no projeto `mymovies/`, na raiz do repositório. Não espreitem antes de tentar!

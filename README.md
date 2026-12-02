@@ -32,7 +32,7 @@ Vão aprender a construir a "cara" das aplicações: uma **Single Page Applicati
 Browser (React, este módulo)  ⇄  JSON  ⇄  API REST Spring Boot  ⇄  Base de dados
 ```
 
-Ao longo das sessões construímos um mini-projeto que cresce de sessão em sessão: componentes, estado, dados da API, routing, e no fim debugging e testes.
+Ao longo das sessões construímos um mini-projeto que cresce de sessão em sessão: componentes, state, dados da API, routing, e no fim debugging e testes.
 
 ## 2. Datas e horário
 
@@ -42,8 +42,8 @@ Todas as sessões das **18:45 às 21:45**, em **Live Training**.
 |---|---|---|
 | 1 | 6.ª, 27 nov 2026 | Setup e JavaScript moderno |
 | 2 | 4.ª, 2 dez 2026 | Imutabilidade, métodos de array, JavaScript assíncrono (event loop, Promises) e o primeiro projeto React (Vite) |
-| 3 | 6.ª, 4 dez 2026 | JSX e componentes; props, listas e `key`; estado e eventos: `useState`, formulários controlados, lifting state up |
-| 4 | 4.ª, 9 dez 2026 | Efeitos e dados: `useEffect`, `fetch` a uma API, loading e erros, CORS |
+| 3 | 6.ª, 4 dez 2026 | JSX e componentes; props, listas e `key`; state e eventos: `useState` e `onClick` |
+| 4 | 4.ª, 9 dez 2026 | Formulários controlados e lifting state up; side effects e dados: `useEffect`, `fetch` a uma API, loading e erros, CORS |
 | 5 | 6.ª, 11 dez 2026 | Composição e organização: `children`, custom hooks, Context API |
 | 6 | 2.ª, 14 dez 2026 | Routing numa SPA com React Router |
 | 7 | 4.ª, 16 dez 2026 | Avançado: `useReducer`, `useRef`, `useMemo`/`useCallback`, React 19 |
@@ -136,6 +136,7 @@ Documents/
   react-trabalho/              ← a vossa pasta: é aqui que escrevem código
     sessao-01/
       js-moderno/
+    mymovies/                  ← o projeto React, o mesmo do início ao fim
 ```
 
 ## 5. Como trabalhamos
@@ -161,12 +162,15 @@ Uma pasta por sessão. Cada uma cresce em dois momentos:
 ```text
 rumos-react-foundations/
   README.md                  ← este ficheiro
+  mymovies/                  ← o projeto React: cresce de sessão em sessão, até ao fim
   sessao-01/
     README.md                ← o plano e as instruções da sessão
     js-moderno/              ← exercícios de JavaScript com testes
     primeiro-componente-exercicio.md
   sessao-02/ …
 ```
+
+O `mymovies` é **um só projeto**, que evolui até ao fim do curso. Para verem como estava no fim de uma sessão, há uma tag por sessão: `git checkout sessao-02` (e `git checkout main` para voltar).
 
 ### Correr os exercícios
 
