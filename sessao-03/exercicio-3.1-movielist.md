@@ -33,6 +33,4 @@ cp ../sessao-03/ficheiros-mymovies/index.css src/
 3. Os filmes **sem rating** (`null`) ficam no fim.
 4. No `App`: `<MovieList title="Os melhores" movies={bestMovies} sortByRating />` (uma prop sem valor é `true`).
 
-Pergunta para pensarem: marquem **The Dark Knight** como favorito em "Os melhores". Porque é que não fica marcado em "Deste século"? Falamos disto na sessão 4.
-
 A solução do 3.1 chega ao repositório no fim da sessão (`git pull`), no `mymovies/` da raiz. A do EXTRA, na sessão 4.

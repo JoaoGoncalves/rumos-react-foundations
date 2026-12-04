@@ -1,12 +1,8 @@
 
 
-//export default function MovieCard(props) {
-// default function MovieCard({movie: {title, director, rating, year}}) {
 export default function MovieCard({movie}) {
 
-  //const {title, director, rating, year} = props.movie;
   const {title, director, rating, year} = movie;
-  //const {title, director, rating, year} = props;
 
   return (
     <article className='card'>
