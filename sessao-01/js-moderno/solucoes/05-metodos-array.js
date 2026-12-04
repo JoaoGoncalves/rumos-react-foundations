@@ -6,6 +6,8 @@
 // JS:   livros.filter((l) => l.disponivel).map((l) => l.titulo)
 // Em React vamos usar o map para transformar um array de dados num array de componentes.
 
+
+
 // 1. map: devolve um array só com os títulos
 export const titulos = (livros) => livros.map((l) => l.titulo);
 
