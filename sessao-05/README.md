@@ -25,4 +25,5 @@
 
 ## Para casa
 
+- O exercício 5.1 (o relógio), que não fizemos na aula: `exercicio-5.1-relogio.md`. Tentem primeiro sem olhar para a solução.
 - Opcional: o mymovies com a vossa API Spring Boot, pelo proxy.
