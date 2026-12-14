@@ -10,6 +10,24 @@ No `Header` do mymovies aparece a hora atual, a mudar a cada segundo: `🕒 21:0
 
 É o mesmo padrão do `WindowSize`, mas com um timer em vez de um listener: o effect liga, o cleanup desliga.
 
+## Antes de começar: duas peças de JavaScript
+
+```js
+// 1 · A hora atual
+const now = new Date();                 // um objeto com a data e a hora deste momento
+now.toLocaleTimeString('pt-PT');        // "18:45:03": só a hora, em texto
+
+// 2 · Repetir uma função de X em X milissegundos
+const id = setInterval(() => {
+  console.log('tick');                  // corre a cada 1000 ms = 1 segundo
+}, 1000);
+
+clearInterval(id);                      // pára o intervalo (precisa do id)
+```
+
+- Para quem vem do Java: `new Date()` é "agora", como o `new Date()` / `LocalDateTime.now()`. O `setInterval` é um Timer que repete: devolve um **id**, e o `clearInterval(id)` cancela-o.
+- O `setInterval` é como o listener do resize: liga-se a algo fora do React e fica a correr. Por isso vai para um `useEffect` com `[]`, e o `clearInterval` vai para o cleanup.
+
 ## Passos
 
 1. Criem `src/components/Clock.jsx`, um componente com a hora num state: `useState(() => new Date())`.
@@ -32,7 +50,7 @@ O CSS (opcional), no fim do `index.css`:
 ## Como testar
 
 - A hora muda a cada segundo, sem saltos.
-- Experimentem comentar o `clearInterval`: com o StrictMode, a hora passa a saltar de 2 em 2 segundos. Porquê? Voltem a pô-lo.
+- Ponham um `console.log('tick')` dentro do intervalo e comentem o `clearInterval`: com o StrictMode passam a aparecer dois ticks por segundo (a hora continua certa). Porquê? Voltem a pô-lo.
 
 ## EXTRA · A pesquisa no título
 
