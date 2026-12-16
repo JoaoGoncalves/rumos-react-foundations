@@ -1,3 +1,5 @@
+import useWindowSize from "../hooks/useWindowSize";
+
 const course = {
     name: 'React Foundations',
     provider: 'Rumos',
@@ -6,8 +8,15 @@ const course = {
 
 export const Footer = () => {
 
+    const {width, height} = useWindowSize();
+
     const {name, provider, sessions} = course;
     const description = `${name} • ${provider} • ${sessions} sessões`;
 
-  return <footer className="footer">{description}</footer>
+  return (
+    <section>
+      <p>Width: {width} / {height}</p>
+      <footer className="footer">{description}</footer>
+    </section>
+  )
 }
