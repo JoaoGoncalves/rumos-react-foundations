@@ -10,20 +10,11 @@ import useDocumentTitle from "./hooks/useDocumentTitle";
 import useLocalStorage from "./hooks/useLocalStorage";
 
 function App() {
-
-  const {movies, isLoading, error} = useMovies();
+  const { movies, isLoading, error } = useMovies();
   const [query, setQuery] = useState("");
-  const [favoriteIds, setFavoriteIds] = useLocalStorage('favoriteIds', [])
+  const [favoriteIds, setFavoriteIds] = useLocalStorage("favoriteIds", []);
 
   useDocumentTitle(`My Movies (${favoriteIds.length} 💚)`);
-  
-  function toggleFavorite(id) {
-    setFavoriteIds(
-      favoriteIds.includes(id)
-        ? favoriteIds.filter((favId) => favId !== id)
-        : [...favoriteIds, id],
-    );
-  }
 
   // derived state
   const text = query.trim().toLowerCase();
@@ -48,30 +39,10 @@ function App() {
     }
     return (
       <>
-        <MovieList
-          title="Os Melhores"
-          movies={bestMovies}
-          favoriteIds={favoriteIds}
-          onToggleFavorite={toggleFavorite}
-        />
-        <MovieList
-          title="Deste Século"
-          movies={thisCentury}
-          favoriteIds={favoriteIds}
-          onToggleFavorite={toggleFavorite}
-        />
-        <MovieList
-          title="Do Futuro"
-          movies={fromTheFuture}
-          favoriteIds={favoriteIds}
-          onToggleFavorite={toggleFavorite}
-        />
-        <MovieList
-          title="Todos Os Filmes"
-          movies={visibleMovies}
-          favoriteIds={favoriteIds}
-          onToggleFavorite={toggleFavorite}
-        />
+        <MovieList title="Os Melhores" movies={bestMovies} />
+        <MovieList title="Deste Século" movies={thisCentury} />
+        <MovieList title="Do Futuro" movies={fromTheFuture} />
+        <MovieList title="Todos Os Filmes" movies={visibleMovies} />
       </>
     );
   }
@@ -79,7 +50,7 @@ function App() {
   return (
     <>
       <main className="app">
-        <Header favoriteCount={favoriteIds.length} />
+        <Header />
         <SearchBar query={query} onQueryChange={setQuery} />
         {renderContent()}
       </main>

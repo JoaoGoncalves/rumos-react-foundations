@@ -16,11 +16,11 @@
 
 ## Depois da sessão (`git pull`)
 
-- `mymovies/`, na raiz: o projeto de hoje (tag `sessao-06`).
-- `sessao-06/snippets/`: o código da sessão.
-- `sessao-06/slides/`: os slides em PDF.
+- `mymovies/`, na raiz: o projeto de hoje (tag `sessao-06`), tal como ficou na aula: os custom hooks (`useWindowSize`, `useMovies`, `useDocumentTitle`, `useLocalStorage`) e os favoritos em Context.
+- `sessao-06/snippets/`: o código da sessão, até onde chegámos (slide 19).
+- `sessao-06/slides/`: os slides em PDF (1 a 19).
 - `sessao-06/solucoes/`: a solução do exercício 6.1.
 
-## Para casa
+## Na próxima sessão (6.ª 18 dez)
 
-- **Exercício 6.2:** o tema escuro com Context, até domingo, 20/12. Enunciado: `exercicio-6.2-tema-escuro.md`.
+Ficámos no slide 19. Começamos com uma revisão do Context, vemos quando usar Context e o **exercício 6.2** (o tema escuro com Context, enunciado em `exercicio-6.2-tema-escuro.md`), e depois seguimos para o routing com React Router.

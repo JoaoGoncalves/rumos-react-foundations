@@ -6,7 +6,7 @@ export default function WindowSize() {
 
   return (
     <p>
-      {size.width} / {size.height}
+      {size.width} / {size.height} 
     </p>
   );
 }
