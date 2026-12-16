@@ -6,24 +6,17 @@ import MovieList from "./components/MovieList";
 import { useEffect, useState } from "react";
 import SearchBar from "./components/SearchBar";
 import useMovies from "./hooks/useMovies";
+import useDocumentTitle from "./hooks/useDocumentTitle";
+import useLocalStorage from "./hooks/useLocalStorage";
 
 function App() {
 
   const {movies, isLoading, error} = useMovies();
-
   const [query, setQuery] = useState("");
-  const [favoriteIds, setFavoriteIds] = useState(
-    () => JSON.parse(sessionStorage.getItem("favoriteIds")) ?? [],
-  );
+  const [favoriteIds, setFavoriteIds] = useLocalStorage('favoriteIds', [])
 
-  useEffect(() => {
-    document.title = `My Movies (${favoriteIds.length} 💚)`;
-  }, [favoriteIds]);
-
-  useEffect(() => {
-    sessionStorage.setItem("favoriteIds", JSON.stringify(favoriteIds));
-  }, [favoriteIds]);
-
+  useDocumentTitle(`My Movies (${favoriteIds.length} 💚)`);
+  
   function toggleFavorite(id) {
     setFavoriteIds(
       favoriteIds.includes(id)
