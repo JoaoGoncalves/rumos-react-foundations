@@ -1,11 +1,5 @@
-import { useFavorites } from "../contexts/favorites-context";
-
-
-export default function MovieCard({ movie }) {
-  const {id, title, director, rating, year } = movie;
-  const {favoriteIds, toggleFavorite} = useFavorites();
-
-  const isFavorite = favoriteIds.includes(id);
+export default function MovieCard({ movie, isFavorite, onToggleFavorite }) {
+  const { title, director, rating, year } = movie;
 
   return (
     <article className="card">
@@ -15,7 +9,7 @@ export default function MovieCard({ movie }) {
       <span className={`badge ${rating >= 8 ? "high" : "normal"}`}>
         ⭐️ {rating?.toFixed(1) ?? "Sem Rating"}
       </span>
-      <button className="favorite" onClick={()=>toggleFavorite(id)}>
+      <button className="favorite" onClick={onToggleFavorite}>
         {isFavorite ? "❤️" : "🤍"}
       </button>
     </article>
