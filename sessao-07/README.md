@@ -10,6 +10,7 @@
 
 ## O que fazemos
 
+0. **O exemplo do avô** (`demo-avo/`): o mesmo ecrã com props (prop drilling) e com Context, lado a lado. Para correr: `cd sessao-07/demo-avo`, `npm install`, `npm run dev`.
 1. **Context, mais simples:** os favoritos saem das props para a Context API, em 4 passos (criar, guardar o state no provider, embrulhar, ler com `use`). Depois comparamos com a versão de 4.ª (com o `useFavorites()`): é a mesma.
 2. **Exercício 6.2** (na aula): o tema escuro com Context. Enunciado: `exercicio-6.2-tema-escuro.md`.
 3. **Routing com React Router:** a lista passa a página (`HomePage`), o `App` passa a layout com `<Outlet />`, uma página por filme (`/movies/:id`, com `useParams`), `Link`, `NavLink`, a 404, o `<title>` do React 19 em cada página e o lazy loading (`lazy()` e `<Suspense>`).

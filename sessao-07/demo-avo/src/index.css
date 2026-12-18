@@ -1,0 +1,44 @@
+:root {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1f2328;
+  background: #f6f7f9;
+}
+
+body { margin: 0; }
+
+.app { max-width: 1100px; margin: 0 auto; padding: 2rem 1.5rem; }
+.app h1 { margin: 0; }
+.lead { color: #59636e; margin: 0.25rem 0 1.5rem; }
+
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+
+.box {
+  border: 2px solid #d8dee4;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  background: #fff;
+}
+.box h2 { margin: 0 0 0.5rem; font-size: 1.2rem; }
+.box h3 { margin: 0.25rem 0 0.75rem; }
+.box p { margin: 0.25rem 0; }
+.box .box { margin-top: 0.75rem; }
+
+.tag { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: #3242f1; }
+.nota { font-size: 0.85rem; color: #59636e; }
+
+.avo { border-color: #1c1d38; }
+.pai { background: #f6f7f9; }
+.pai.passa { border: 2px dashed #d93d50; background: #fdecee; }
+.pai.passa .nota { color: #d93d50; }
+.neto { border-color: #14946b; }
+
+button {
+  font: inherit;
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #3242f1;
+  background: #3242f1;
+  color: #fff;
+  cursor: pointer;
+}
