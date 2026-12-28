@@ -32,7 +32,7 @@ Vão aprender a construir a "cara" das aplicações: uma **Single Page Applicati
 Browser (React, este módulo)  ⇄  JSON  ⇄  API REST Spring Boot  ⇄  Base de dados
 ```
 
-Ao longo das sessões construímos um mini-projeto que cresce de sessão em sessão: componentes, state, dados da API, routing, e no fim debugging e testes.
+Ao longo das sessões construímos um mini-projeto que cresce de sessão em sessão: componentes, state, dados da API, Context, routing e formulários.
 
 ## 2. Datas e horário
 
@@ -43,12 +43,12 @@ Todas as sessões das **18:45 às 21:45**, em **Live Training**.
 | 1 | 6.ª, 27 nov 2026 | Setup e JavaScript moderno |
 | 2 | 4.ª, 2 dez 2026 | Imutabilidade, métodos de array, JavaScript assíncrono (event loop, Promises) e o primeiro projeto React (Vite) |
 | 3 | 6.ª, 4 dez 2026 | JSX e componentes; props, listas e `key` |
-| 4 | 4.ª, 9 dez 2026 | State e eventos: hooks, `useState` e `onClick`; formulários controlados e lifting state up; side effects e dados: `useEffect`, `fetch` a uma API, loading e erros, CORS |
-| 5 | 6.ª, 11 dez 2026 | Composição e organização: `children`, custom hooks, Context API |
-| 6 | 2.ª, 14 dez 2026 | Routing numa SPA com React Router |
-| 7 | 4.ª, 16 dez 2026 | Avançado: `useReducer`, `useRef`, `useMemo`/`useCallback`, React 19 |
-| 8 | 6.ª, 18 dez 2026 | Debugging: React DevTools, StrictMode, error boundaries; introdução a testes |
-| 9 | 2.ª, 21 dez 2026 | Fecho do projeto e avaliação final |
+| 4 | 4.ª, 9 dez 2026 | State e eventos: hooks, `useState` e `onClick`; formulários controlados e lifting state up |
+| 5 | 2.ª, 14 dez 2026 | Side effects e dados: `useEffect`, `fetch` a uma API com json-server |
+| 6 | 4.ª, 16 dez 2026 | Custom hooks e uma primeira versão da Context API |
+| 7 | 6.ª, 18 dez 2026 | Context API, mais simples; routing com React Router |
+| 8 | 2.ª, 21 dez 2026 | O fim do routing (uma página por filme, lazy loading) e formulários com o React 19 |
+| 9 | 3.ª, 29 dez 2026 | Soluções dos exercícios, avaliação final e fecho do curso |
 
 ## 3. Antes da 1.ª sessão: instalar
 
@@ -73,7 +73,7 @@ nvm alias default lts/*      # no nvm-windows: nvm use <versão>
 - **macOS:** `xcode-select --install` num terminal, ou `brew install git`.
 - **Linux:** `sudo apt install git` (ou o equivalente da vossa distribuição).
 
-Não é preciso conta no GitHub: o repositório é público.
+Para obter o material não é preciso conta no GitHub: o repositório é público. Precisam de uma para me entregarem os exercícios e a avaliação num repositório vosso, privado, com convite para `JoaoGoncalves` (em alternativa, podem entregar por email).
 
 ### 3.3 Visual Studio Code
 
@@ -192,7 +192,7 @@ Não é preciso `npm install`: os testes usam o test runner que já vem com o No
 ## 7. Certificado e avaliação
 
 - **Na 1.ª sessão**, confirmem os vossos dados no Portal do Formando (ou no formulário que receberam por email): o certificado depende disso.
-- **Na última sessão (21 dez)** há uma avaliação e um questionário de avaliação do módulo. **O certificado e o badge Credly só são emitidos depois de responderem ao questionário** (confirmem a pasta de spam).
+- **Na última sessão (29 dez)** há uma avaliação e um questionário de avaliação do módulo. **O certificado e o badge Credly só são emitidos depois de responderem ao questionário** (confirmem a pasta de spam).
 
 ## 8. Dúvidas e contactos
 
