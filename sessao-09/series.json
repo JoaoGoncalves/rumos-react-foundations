@@ -1,0 +1,39 @@
+{
+  "series": [
+    {
+      "id": "1",
+      "title": "The Queen's Gambit",
+      "year": 2020,
+      "episodes": 7,
+      "rating": 8.5
+    },
+    {
+      "id": "2",
+      "title": "Chernobyl",
+      "year": 2019,
+      "episodes": 5,
+      "rating": 9.3
+    },
+    {
+      "id": "3",
+      "title": "Band of Brothers",
+      "year": 2001,
+      "episodes": 10,
+      "rating": 9.4
+    },
+    {
+      "id": "4",
+      "title": "Fleabag",
+      "year": 2016,
+      "episodes": 12,
+      "rating": 8.7
+    },
+    {
+      "id": "5",
+      "title": "When They See Us",
+      "year": 2019,
+      "episodes": 4,
+      "rating": 8.8
+    }
+  ]
+}
