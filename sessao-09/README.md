@@ -13,7 +13,7 @@
    - `sessao-07/solucoes/exercicio-7.1/` (a página dos favoritos)
    - `sessao-08/solucoes/exercicio-8.2/` (um filme de cada vez; a `MovieDetailsPage` já inclui o `RatingForm` do 8.1)
    - `sessao-08/solucoes/exercicio-8.1/` (a nota de um filme)
-2. **Exercício de avaliação:** a página "Séries" (`exercicio-9.1-series.md`), individual. Começa na aula e pode ser entregue até 2.ª, 4 de janeiro de 2027, num repositório privado no GitHub (em alternativa, pelo Moodle ou por email).
+2. **Exercício de avaliação:** a página "Séries" (`exercicio-9.1-series.md`), individual. Começa na aula e pode ser entregue até 2.ª, 4 de janeiro de 2027, num repositório privado no GitHub (ou por email). No fim, uma mensagem no Moodle a dizer que entregaram.
 3. **Dúvidas** sobre o exercício. A solução é publicada depois de 4 de janeiro.
 4. **Questionário da Rumos** e fecho.
 

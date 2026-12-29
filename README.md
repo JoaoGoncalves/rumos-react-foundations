@@ -73,7 +73,7 @@ nvm alias default lts/*      # no nvm-windows: nvm use <versão>
 - **macOS:** `xcode-select --install` num terminal, ou `brew install git`.
 - **Linux:** `sudo apt install git` (ou o equivalente da vossa distribuição).
 
-Para obter o material não é preciso conta no GitHub: o repositório é público. Precisam de uma para me entregarem os exercícios e a avaliação num repositório vosso, privado, com convite para `JoaoGoncalves` (em alternativa, podem entregar pelo Moodle ou por email).
+Para obter o material não é preciso conta no GitHub: o repositório é público. Precisam de uma para me entregarem os exercícios e a avaliação num repositório vosso, privado, com convite para `JoaoGoncalves` (em alternativa, podem entregar por email).
 
 ### 3.3 Visual Studio Code
 
