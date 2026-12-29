@@ -94,12 +94,14 @@ Façam com que os episódios vistos não se percam, nem com F5, usando o `useLoc
 4. No GitHub, na página do repositório: **Settings › Collaborators › Add people** e convidem **`JoaoGoncalves`**.
 5. Confirmem no site que os vossos ficheiros estão lá e que a pasta `node_modules` não está.
 
-### Por email (alternativa)
+### Pelo Moodle ou por email (alternativa)
 
-Quem não conseguir usar o GitHub envia para edu@joaogoncalves.net os ficheiros que criou ou mudou: `SeriesCard.jsx`, `SeriesPage.jsx`, `main.jsx`, `Header.jsx`.
+Quem não conseguir usar o GitHub envia os ficheiros que criou ou mudou: `SeriesCard.jsx`, `SeriesPage.jsx`, `main.jsx`, `Header.jsx`. De preferência **pelo Moodle**, para ficarem no dossier do curso; se não der, por email, para edu@joaogoncalves.net.
+
+Não os publiquem no fórum da turma: a entrega é individual e o fórum é visto por todos.
 
 ### Nos dois casos
 
-Mandem um email curto para edu@joaogoncalves.net com o vosso nome, o link do repositório (se for o caso) e até que nível chegaram.
+Mandem uma mensagem curta, **pelo Moodle** ou para edu@joaogoncalves.net, com o vosso nome, o link do repositório (se for o caso) e até que nível chegaram.
 
 A solução é publicada no repositório do curso depois dessa data.

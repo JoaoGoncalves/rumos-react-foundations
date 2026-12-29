@@ -10,7 +10,7 @@
 ## Plano
 
 1. **Soluções** dos exercícios 7.1, 8.2 e 8.1, corrigidas em conjunto.
-2. **Exercício de avaliação:** a página "Séries" (`exercicio-9.1-series.md`), individual. Começa na aula e pode ser entregue até 2.ª, 4 de janeiro de 2027, num repositório privado no GitHub (ou por email).
+2. **Exercício de avaliação:** a página "Séries" (`exercicio-9.1-series.md`), individual. Começa na aula e pode ser entregue até 2.ª, 4 de janeiro de 2027, num repositório privado no GitHub (em alternativa, pelo Moodle ou por email).
 3. **Dúvidas** sobre o exercício. A solução é publicada depois de 4 de janeiro.
 4. **Questionário da Rumos** e fecho.
 
