@@ -8,7 +8,7 @@ import { BrowserRouter, Routes, Route } from "react-router";
 import HomePage from "./pages/HomePage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
 import AboutPage from "./pages/AboutPage.jsx";
-import { AddMoviePage, MovieDetailsPage } from "./pages/lazy-pages.js";
+import { AddMoviePage, FavoritesPage, MovieDetailsPage } from "./pages/lazy-pages.js";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -21,6 +21,7 @@ createRoot(document.getElementById("root")).render(
               <Route path="about" element={<AboutPage />} >
                 <Route path="xpto" element={<p>XPTO</p>} />
               </Route>
+              <Route path="favorites" element={<FavoritesPage />} />
               <Route path="movies/:id" element={<MovieDetailsPage />} />
               <Route path="movies/new" element={<AddMoviePage />} />
               <Route path="*" element={<NotFoundPage />} />

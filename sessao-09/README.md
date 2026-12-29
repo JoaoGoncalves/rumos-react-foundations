@@ -5,11 +5,11 @@
 ## Antes da sessão
 
 - `git pull` na pasta do repositório.
-- Ter o vosso `mymovies` a correr com `npm start` (a API e o Vite). Quem não tiver o projeto em dia parte do `mymovies/` que está na raiz do repositório (tag `sessao-08`), com `npm install`. O `db.json` dessa pasta já traz as séries do exercício.
+- Ter o vosso `mymovies` a correr com `npm start` (a API e o Vite). Quem não tiver o projeto em dia parte do `mymovies/` que está na raiz do repositório, com `npm install`: já traz as soluções do 7.1, 8.1 e 8.2. O `db.json` dessa pasta já traz as séries do exercício.
 
 ## Plano
 
-1. **Soluções** dos exercícios 7.1, 8.2 e 8.1: revemos o código em conjunto. Já estão no repositório:
+1. **Soluções** dos exercícios 7.1, 8.2 e 8.1: revemos o código em conjunto. Já estão no `mymovies/` da raiz do repositório e, exercício a exercício, em:
    - `sessao-07/solucoes/exercicio-7.1/` (a página dos favoritos)
    - `sessao-08/solucoes/exercicio-8.2/` (um filme de cada vez; a `MovieDetailsPage` já inclui o `RatingForm` do 8.1)
    - `sessao-08/solucoes/exercicio-8.1/` (a nota de um filme)
