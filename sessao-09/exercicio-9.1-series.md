@@ -12,7 +12,7 @@ O exercício tem três níveis. Façam-nos **por ordem** e gravem no fim de cada
 
 ## Antes de começar
 
-1. Copiem a lista `"series"` do ficheiro `sessao-09/series.json` para o vosso `db.json`, ao lado de `"movies"`:
+1. Copiem a lista `"series"` do ficheiro `sessao-09/series.json` para o vosso `db.json`, ao lado de `"movies"` (o `git pull` não o faz por vocês, porque trabalham na vossa cópia):
 
 ```json
 {
@@ -59,11 +59,15 @@ Uma página `src/pages/SeriesPage.jsx`, no endereço `/series`.
 - A rota no `main.jsx` e um `NavLink` "📺 Séries" no `Header`.
 - Tirem o cartão de teste da `AboutPage`.
 
+**Opcional, para quem quiser ir mais longe:** ponham o `fetch` num custom hook, `src/hooks/useSeries.js`, como fizeram com o `useMovies`. Devolve `{ series, isLoading, error }` e a página fica mais limpa. Com o `useEffect` diretamente na página também está certo.
+
 ## Nível 3 · O extra
 
 Vejam alguns episódios, mudem para "Filmes" e voltem a "Séries": o contador voltou a zero. Porquê?
 
 Façam com que os episódios vistos não se percam, nem com F5, usando o `useLocalStorage` que já têm. Atenção: cada série tem de ter o seu próprio contador.
+
+**Pista:** se o contador estiver dentro de cada cartão, a chave do localStorage tem de levar o `id` da série, por exemplo `` `series-${id}-watched` ``. Com a mesma chave em todos, os cartões gravam uns por cima dos outros.
 
 ## Como testar
 
